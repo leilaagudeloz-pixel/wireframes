@@ -1,0 +1,60 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+.main-wrapper {
+    border: 2px solid black;
+    padding: 20px;
+    overflow: hidden;
+}
+
+header {
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.nav-float {
+    float: right;
+}
+
+.nav-float span {
+    margin-left: 15px;
+}
+
+.top-block, .middle-grid, .bottom-area {
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    text-align: justify;
+}
+
+.card {
+    float: left;
+    width: 30%;
+    margin-right: 3.33%;
+    border: 1px solid #ccc;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.card:last-child {
+    margin-right: 0;
+}
+
+.img-placeholder {
+    float: left;
+    width: 200px;
+    height: 150px;
+    border: 1px solid black;
+    background: linear-gradient(to top left, transparent 49%, black 49%, black 51%, transparent 51%),
+                linear-gradient(to top right, transparent 49%, black 49%, black 51%, transparent 51%);
+}
+
+.bottom-text {
+    float: right;
+    width: calc(100% - 230px);
+}

@@ -1,0 +1,57 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+.main-wrapper {
+    border: 2px solid black;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+}
+
+header span {
+    margin-left: 15px;
+}
+
+.top-block, .middle-grid, .bottom-flex {
+    border: 1px solid black;
+    padding: 15px;
+    text-align: justify;
+}
+
+.middle-grid {
+    display: flex;
+    gap: 15px;
+}
+
+.card {
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.bottom-flex {
+    display: flex;
+    gap: 20px;
+}
+
+.img-placeholder {
+    flex: 0 0 200px;
+    height: 150px;
+    border: 1px solid black;
+    background: linear-gradient(to top left, transparent 49%, black 49%, black 51%, transparent 51%),
+                linear-gradient(to top right, transparent 49%, black 49%, black 51%, transparent 51%);
+}
+
+.bottom-text {
+    flex: 1;
+}

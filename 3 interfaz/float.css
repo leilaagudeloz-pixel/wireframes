@@ -1,0 +1,80 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+.wrapper {
+    border: 2px solid black;
+    padding: 20px;
+    overflow: hidden;
+}
+
+header {
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+nav {
+    float: right;
+}
+
+nav span {
+    margin-left: 15px;
+}
+
+.main-layout {
+    overflow: hidden;
+}
+
+.side-col {
+    float: left;
+    width: 23%;
+    border: 1px solid black;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.center-col {
+    float: left;
+    width: 50%;
+    margin: 0 2%;
+    box-sizing: border-box;
+}
+
+.side-col:last-child {
+    float: right;
+    margin-right: 0;
+}
+
+.text-block, .video-placeholder {
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.img-box {
+    height: 150px;
+    border: 1px solid black;
+    margin-bottom: 10px;
+    background: linear-gradient(to top left, transparent 49.5%, black 49.5%, black 50.5%, transparent 50.5%),
+                linear-gradient(to top right, transparent 49.5%, black 49.5%, black 50.5%, transparent 50.5%);
+}
+
+.video-placeholder {
+    height: 180px;
+    padding: 0;
+    position: relative;
+}
+
+.video-controls {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    border-top: 1px solid #4a90e2;
+    padding: 5px;
+    box-sizing: border-box;
+    color: #4a90e2;
+}
